@@ -18,5 +18,25 @@
       "update_all": "全部更新",
       "update_non_collection": "更新非合集的 mods"
     }
+  },
+  "manualInstaller": {
+    "title": "選擇安裝資料夾",
+    "intro": "選擇遊戲目錄內要將 {{modName}} 安裝到哪個資料夾。",
+    "folder": "資料夾",
+    "gameFolder": "遊戲資料夾",
+    "newFolder": "新資料夾",
+    "createFolder": "建立資料夾",
+    "invalidFolder": "資料夾必須位於遊戲目錄內",
+    "skipTopFolder": "略過最上層資料夾（{{folder}}）",
+    "preview": "檔案將會安裝至：",
+    "useAsDefault": "日後這款遊戲的 mods 都使用此資料夾",
+    "dontAskAgain": "不再詢問",
+    "useForAll": "其餘所有 mods 都使用此資料夾（還有 {{count}} 個）",
+    "useForAll_0": "其餘所有 mods 都使用此資料夾（還有 {{count}} 個）",
+    "useForAll_plural": "其餘所有 mods 都使用此資料夾（還有 {{count}} 個）",
+    "useForAll_one": "其餘所有 mods 都使用此資料夾（還有 {{count}} 個）",
+    "useForAll_other": "其餘所有 mods 都使用此資料夾（還有 {{count}} 個）",
+    "cancel": "取消",
+    "install": "安裝"
   }
 }
